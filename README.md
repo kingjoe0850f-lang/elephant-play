@@ -1,14 +1,16 @@
 # Elephant Play
 
-**Watch together, even when the sofa is a thousand miles away.**
+[![Two screens. One sofa. Watch together with synced playback, voice and chat on desktop.](media/movie-night.png)](https://github.com/kingjoe0850f-lang/elephant-play/releases/tag/v1.4.0)
 
-Send a friend one invite. Pause for a conversation, rewind a scene together or drop a reaction without switching tabs. Each viewer plays the video on their own device.
+**[Download 1.4.0 for desktop](https://github.com/kingjoe0850f-lang/elephant-play/releases/tag/v1.4.0)** · [Report a playback issue](https://github.com/kingjoe0850f-lang/elephant-play/issues)
+
+When someone says “wait, go back,” either of you can rewind. Pair your video tabs, talk over voice and send reactions without leaving the movie.
 
 [Chrome Web Store](https://chromewebstore.google.com/detail/dcjikmomjmlgcfjjccnelniaogfchbbb) · [Browser setup](https://elephant-play-seven.vercel.app/setup.html) · [Privacy](https://elephant-play-seven.vercel.app/privacy.html)
 
 ## Desktop 1.4.0
 
-This repository contains the development build. The store may carry an earlier release.
+Use the GitHub release above for paired tabs and floating chat. The store may carry an earlier release.
 
 1. Install on both computers. Open **Watch Room** and send the invite privately.
 2. Add a public video page. Supported Miruro watch links can open automatically. For other sites select **Pair movie tab** and grant optional site access if needed.
