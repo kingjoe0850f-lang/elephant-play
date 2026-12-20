@@ -1,0 +1,3 @@
+Firefox desktop 140+ development build. Not signed by Mozilla. Extract the archive, open about:debugging#/runtime/this-firefox and choose Load Temporary Add-on, then manifest.json. Firefox removes temporary add-ons at restart. Allow access to the companion and movie sites. This build pairs movie tabs only.
+
+Open Watch Room from the extension. Send the invitation privately. Supported Miruro watch links pair automatically. For other websites use Pair movie tab. Keep the room open. Voice is opt-in. The chat bubble appears in paired tabs only. Use trusted sites only, as sites may observe keystrokes. Unpair before leaving the movie.

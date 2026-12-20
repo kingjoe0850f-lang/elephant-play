@@ -1,0 +1,34 @@
+body.locked> :not(#installer){display:none!important}
+#installer{max-width:1080px;margin:0 auto;padding:5vh 24px}
+#installer nav{display:flex;align-items:center;margin-bottom:9vh}
+#installer a,footer a{color:#cafa76;text-decoration:none}
+#installer article{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6vw}
+#installer h1{font-size:clamp(40px,5vw,72px);line-height:1.02;letter-spacing:-.055em;margin:18px 0}
+#installer p{font-size:16px;line-height:1.55}
+#installer .cta{display:inline-block;padding:15px 21px;background:#cbfa76;color:#15170f;font-weight:700;border-radius:12px;margin:24px 0 18px}
+#installer form,.queue{background:#1a1b20;border:1px solid #31323a;border-radius:18px;padding:20px}
+#installer form{background:linear-gradient(160deg,#3b304b,#1b1c21 70%);padding:32px}
+#installer form input,#fields input+input{margin-top:14px}
+#installer form button{width:100%;margin-top:12px}
+#installer form p{font-size:14px}
+#installer img{margin-right:10px}
+#installer .kicker,.kicker{color:#cbfa76;letter-spacing:.13em;font-size:11px;font-weight:700;text-transform:uppercase}
+#installer .brand{display:flex;align-items:center;letter-spacing:-1px}
+#joinRoom{background:transparent;color:#cafa76}
+#roomIntro{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#130d27c7,transparent 72%);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:5%}
+#roomIntro h2{font-size:clamp(24px,3.3vw,52px);letter-spacing:-.045em;max-width:46%;line-height:1.04;margin:12px 0 20px}
+#roomIntro button{pointer-events:auto}
+#roomIntro #firstInvite{background:#14131fcf}
+#present{margin-left:auto;color:#b6b7c0;font-size:13px}
+.queue{margin-top:16px;padding:16px 20px}
+.queue h2{font-size:18px}
+#queueList p{margin:5px 0 0}
+.item{padding:10px 0;border-top:1px solid #33343b;margin-top:10px}
+.item span,#queueCount{font-size:13px;color:#b4b5bc}
+.item b{flex:1;overflow-wrap:anywhere}
+.item button,#queueAdd{padding:9px 13px}
+aside{max-height:calc(100dvh - 108px);position:sticky;top:12px}
+button:focus-visible,a:focus-visible{outline:3px solid #cbfa76;outline-offset:3px}
+@media(max-width:850px){aside{position:static;max-height:none}#installer article{grid-template-columns:1fr}#installer nav{margin-bottom:5vh}#joinRoom{padding:6px}#installer form{padding:22px}#roomIntro h2{font-size:30px}}
+@media(max-width:600px){header>div{flex-wrap:wrap;height:auto;padding:10px 0}#joinRoom{font-size:12px}#profile{max-width:22%}#roomIntro h2{font-size:20px;margin:6px 0 8px}#roomIntro{justify-content:flex-start;padding:13px}#firstInvite{display:none}#firstMovie{font-size:12px;padding:8px}#roomIntro .kicker{font-size:10px}.queue{padding:12px}#present{font-size:11px}#installer nav a{font-size:12px}}
+@media(max-width:390px){#joinRoom{font-size:11px}#roomIntro h2{max-width:40%}}

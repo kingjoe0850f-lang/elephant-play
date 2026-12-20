@@ -1,0 +1,67 @@
+{
+  "manifest_version": 3,
+  "name": "Elephant Play",
+  "version": "1.4.0",
+  "description": "Pair movie tabs with an Elephant Play room for synchronized playback and conversation.",
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "permissions": [
+    "storage",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "Elephant Play",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "scripts": [
+      "worker.js"
+    ]
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+E"
+      },
+      "description": "Open Elephant Play"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://elephant-play-seven.vercel.app/*"
+      ],
+      "js": [
+        "bridge.js",
+        "launch.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://www.miruro.to/*",
+        "https://miruro.to/*",
+        "https://strm.cx/*",
+        "https://*.strm.cx/*"
+      ],
+      "js": [
+        "orb.js",
+        "movie.js"
+      ],
+      "all_frames": true
+    }
+  ],
+  "optional_host_permissions": [
+    "https://*/*"
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "sync@elephant-play-seven.vercel.app",
+      "strict_min_version": "140.0"
+    }
+  }
+}

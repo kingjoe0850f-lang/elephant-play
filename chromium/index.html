@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22%3E%3Ctext y=%2233%22 font-size=%2233%22%3E🐘%3C/text%3E%3C/svg%3E"><title>Elephant Play • Watch together</title><link rel="stylesheet" href="/capture-style.css">
+<header><div class="row"><strong><svg viewBox="0 0 44 40" style="width:38px;height:36px;margin-right:5px" aria-hidden="true"><path fill="#cbfa76" d="M2 21C2 9 10 3 22 3S39 9 39 20v7q0 4 4 2c0 9-10 10-10 0v-6h-5v12H18v-7h-6v7H2Z"/><path fill="#141518" d="M13 9Q8 17 13 25L25 17Z"/><circle cx="31" cy="14" r="2" fill="#141518"/></svg>Elephant Play</strong><button id="profile"></button><button class="lime" id="invite" data-icon="link">Invite friends</button></div></header>
+<main><section>
+<div class="row heading"><h1>Watch room</h1><small id="status">Connecting</small><button id="add" data-icon="plus">Add video</button></div>
+<div id="screen">
+<div id="web" hidden></div><canvas width="1280" height="720"></canvas><video playsinline preload="auto" referrerpolicy="no-referrer" hidden></video>
+<button id="center" aria-label="Play"></button>
+<div id="controls"><input type="range" min="0" max="1000" value="0" id="seek" aria-label="Seek"><div class="row">
+<button id="play" aria-label="Play or pause"></button><button id="sound" aria-label="Mute"></button><span id="time"></span><button id="full" data-icon="full" aria-label="Fullscreen"></button></div></div></div>
+<h2 id="title">Afterglow</h2><p id="desc">Elephant Play original • Animated short</p>
+<div class="voice row"><div><b>Voice chat</b><p id="voiceInfo">Your mic is off</p></div><button id="mic" data-icon="mic">Join voice</button></div>
+</section>
+<aside><div class="row tabs"><button class="active" id="chatTab" data-icon="chat">Chat</button><button id="peopleTab" data-icon="people">People <span id="count">0</span></button></div>
+<div id="messages"><div id="empty"><b>Welcome to the room</b><p>Invite friends to watch and chat together.</p></div></div>
+<div id="people" hidden></div>
+<form id="chat"><input id="message" maxlength="1000" placeholder="Send a message…" aria-label="Message" autocomplete="off"><button class="lime" data-icon="send" aria-label="Send"></button></form></aside></main>
+<dialog><form id="modal"><div class="row"><h2></h2><button type="button" id="close" aria-label="Close">✕</button></div><div id="fields"></div><button class="lime" id="save">Save</button></form></dialog>
+<div id="toast" hidden></div>
+<script src="/peer.min.js"></script><script src="/capture-scene.js"></script><script src="/capture-app.js"></script><script src="/host.js"></script></html>
+
+
+
+
